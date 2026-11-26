@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gisela C. Camacho-Ciurana</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caladea:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fbf7f2;--ink:#2a2236;--muted:#6e6480;--coral:#e56368;--pink:#bf5d9b;--violet:#8555e8;--blend:multiply;--wash:.55}
+@media (prefers-color-scheme:dark){:root{--paper:#17121f;--ink:#ece6f2;--muted:#a79fb6;--blend:screen;--wash:.32}}
+*{box-sizing:border-box}
+html{background:var(--paper)}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.65 Cambria,Caladea,Georgia,serif;overflow-x:hidden}
+/* paper grain */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:3;opacity:.07;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* watercolour washes */
+.wash{position:fixed;border-radius:50%;pointer-events:none;z-index:0;filter:url(#wc);mix-blend-mode:var(--blend);opacity:var(--wash)}
+.w1{width:620px;height:480px;left:-220px;top:-180px;background:radial-gradient(closest-side,var(--coral),rgba(229,99,104,.35) 55%,transparent)}
+.w2{width:520px;height:560px;right:-260px;top:30vh;background:radial-gradient(closest-side,var(--pink),rgba(191,93,155,.3) 60%,transparent)}
+.w3{width:560px;height:420px;left:-200px;bottom:-200px;background:radial-gradient(closest-side,var(--violet),rgba(133,85,232,.3) 55%,transparent)}
+main{position:relative;z-index:1;max-width:700px;margin:0 auto;padding:28px 20px 80px}
+a{color:var(--ink);text-decoration-color:var(--coral);text-underline-offset:3px}
+a:hover{color:var(--coral)}
+nav{display:flex;justify-content:flex-end;align-items:center;font-size:.9rem}
+nav a{text-decoration:none;color:var(--muted)}
+nav img{height:120px;width:auto}
+.hero{margin:72px 0 56px}
+h1{font-weight:400;font-size:2.6rem;line-height:1.15;margin:0 0 .6rem;letter-spacing:-.01em}
+.brush{position:relative;z-index:0;display:inline-block}
+.brush::after{content:"";position:absolute;left:-.5em;right:-.8em;top:-.3em;bottom:-.45em;z-index:-1;
+  background:url(brush_2.png) center/100% 100% no-repeat}
+.role{color:var(--muted);margin:.1rem 0}
+.links{margin-top:1rem;font-size:.95rem}
+.links a{margin-right:1.2rem}
+section{margin:0 0 64px}
+h2{font-size:.82rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin:0 0 1.2rem;display:inline-block;
+  position:relative;z-index:0;padding:.75rem 1.6rem .75rem 1.1rem}
+h2::before{content:"";position:absolute;inset:-4px -26px -4px -12px;z-index:-1;
+  background:url(brush_1.png) center/100% 100% no-repeat}
+section:nth-of-type(3n+2) h2::before{background-image:url(brush_2.png)}
+section:nth-of-type(3n) h2::before{background-image:url(brush_3.png)}
+p{margin:.3rem 0}
+.justify{text-align:justify;hyphens:auto}
+ul,ol{list-style:none;padding:0;margin:0}
+.entries li{display:grid;grid-template-columns:120px 1fr;gap:14px;margin:.55rem 0}
+.when{color:var(--muted);font-style:italic;font-size:.92rem}
+.pubs li{margin:.9rem 0}
+.pubs .who{display:block;color:var(--muted);font-size:.9rem}
+h3{font-weight:400;font-style:italic;color:var(--muted);font-size:.95rem;margin:1.4rem 0 .2rem}
+@media (max-width:600px){h1{font-size:2rem}.hero{margin:48px 0 40px}.entries li{grid-template-columns:1fr;gap:0}}
+@media (max-width:600px){nav img{height:84px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="wc" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency=".013" numOctaves="3" seed="7" result="t"/>
+    <feDisplacementMap in="SourceGraphic" in2="t" scale="55" xChannelSelector="R" yChannelSelector="G" result="d"/>
+    <feGaussianBlur in="d" stdDeviation="1.6"/>
+  </filter>
+</svg>
+<div class="wash w1"></div><div class="wash w2"></div><div class="wash w3"></div>
+<main>
+  <nav><img src="logo_dragon_gccc_final_gradient_t.png" alt="GCCC dragon logo"></nav>
+
+  <div class="hero">
+    <!-- photo goes here when available (round, with a watercolour halo) -->
+    <h1 class="brush">Gisela C. Camacho-Ciurana</h1>
+    <p class="role">PhD candidate in Cosmology · Institute of Space Sciences (ICE-CSIC), Barcelona</p>
+    <p class="role">Expected PhD defence: December 2027</p>
+    <p class="links"><a href="https://orcid.org/0009-0002-2709-9728">ORCID</a><a href="https://github.com/GisCris">GitHub</a></p>
+  </div>
+
+  <section><h2>Research</h2>
+    <p class="justify">I work on weak gravitational lensing as a geometric probe of cosmic distances. My PhD focuses on lensing (shear)
+      ratios, ratios of galaxy–galaxy lensing signals sharing the same lens sample, combined with CMB lensing as an
+      additional high-redshift source plane, to constrain distances and curvature. I led the shear ratio test for the
+      DES Year 6 key-project analysis, and I will perform the shear ratio test for the Euclid first data release (DR1).</p>
+  </section>
+
+  <section><h2>Positions</h2><ul class="entries">
+    <li><span class="when">2023 – now</span><span><b>PhD in Cosmology</b>, ICE-CSIC, Barcelona. Supervisor: Dr. Alex Alarcón. Thesis: <i>Cosmology with galaxy surveys</i>.</span></li>
+    <li><span class="when">2026</span><span><b>Research stay</b>, Leiden Observatory. Host: Prof. Henk Hoekstra. CSIC iMOVE fellowship.</span></li>
+    <li><span class="when">2023</span><span><b>Research internship</b>, Konkoly Observatory and Eötvös Loránd University, Budapest.</span></li>
+  </ul></section>
+
+  <section><h2>Education</h2><ul class="entries">
+    <li><span class="when">2020 – 2022</span><span><b>MSc in Astrophysics</b>, Universidad de La Laguna.</span></li>
+    <li><span class="when">2016 – 2020</span><span><b>BSc in Physics</b>, Universitat de Barcelona.</span></li>
+  </ul></section>
+
+  <section><h2>Collaborations</h2><ul class="entries">
+    <li><span class="when">2023 – now</span><span><b>Dark Energy Survey</b>, full member. Led the Y6 shear ratio test.</span></li>
+    <li><span class="when">2026 – now</span><span><b>Euclid Consortium</b>, member. Shear ratio test for DR1.</span></li>
+  </ul></section>
+
+  <section><h2>Publications</h2>
+    <h3>Main contributions</h3><ol class="pubs">
+    <li><a href="https://arxiv.org/abs/2601.15175">Dark Energy Survey Year 6 Results: Galaxy–galaxy lensing</a>
+      <span class="who">G. Giannini, <b>G. Camacho-Ciurana</b>, et al. (2026) · led the shear ratio test</span></li>
+    <li><a href="https://arxiv.org/abs/2510.23566">Dark Energy Survey Year 6 Results: Redshift Calibration of the Weak Lensing Source Galaxies</a>
+      <span class="who">B. Yin, A. Amon, A. Campos, M. A. Troxel, W. d'Assignies, G. M. Bernstein, <b>G. Camacho-Ciurana</b>, et al. (2025) · shear ratio validation</span></li>
+    <li><a href="https://doi.org/10.1051/0004-6361/202348970">The cosmic microwave background lensing imprint of cosmic voids detected in the WISE-Pan-STARRS luminous red galaxy catalog</a>
+      <span class="who"><b>G. Camacho-Ciurana</b>, P. Lee, N. Arsenov, A. Kovács, I. Szapudi, I. Csabai (2024) · A&amp;A 689, A171</span></li>
+    </ol>
+    <h3>DES Collaboration papers</h3><ol class="pubs">
+    <li><a href="https://arxiv.org/abs/2605.27221">Constraints on Dynamical Dark Energy from Multiple Probes in the Full Dark Energy Survey</a><span class="who">DES Collaboration (2026)</span></li>
+    <li><a href="https://arxiv.org/abs/2602.10065">Dark Energy Survey Year 6 Results: Cosmological Constraints from Cosmic Shear</a><span class="who">DES Collaboration (2026)</span></li>
+    <li><a href="https://arxiv.org/abs/2601.14559">Dark Energy Survey Year 6 Results: Cosmological Constraints from Galaxy Clustering and Weak Lensing</a><span class="who">DES Collaboration (2026)</span></li>
+    </ol>
+  </section>
+
+  <section><h2>Talks</h2><ul class="entries">
+    <li><span class="when">2026</span><span>PASCOS 2026 (UK) — <i>Dark Energy Survey Year 6: Cosmological Results and Lensing Ratios</i></span></li>
+    <li><span class="when">2026</span><span>COSMOS-26 (Spain), poster — <i>Lensing Ratios: A Geometric Probe of Cosmic Distances</i></span></li>
+    <li><span class="when">2025</span><span>DarkMap Conference (Budapest) — <i>The Shear Ratio test for DES Y6</i></span></li>
+    <li><span class="when">2022</span><span>Cosmology and Astroparticles Jamboree II (IAC) — <i>Cosmic voids in the upcoming J-PAS survey: prospects for CMB cross-correlation measurements</i>; poster at DNC 2022 (IAC)</span></li>
+  </ul></section>
+
+  <section><h2>Also</h2><ul class="entries">
+    <li><span class="when">2025</span><span>Local Organising Committee, Summer School on Observational Cosmology, ICE-CSIC</span></li>
+    <li><span class="when">2024</span><span>Summer School on Cosmology, ICTP, Trieste</span></li>
+    <li><span class="when">2023</span><span>Science educator, CosmoCaixa science museum, Barcelona</span></li>
+    <li><span class="when">2021</span><span>Observing runs, IAC80 telescope, Teide Observatory</span></li>
+    <li><span class="when">2018 – 2019</span><span>Science teacher, Psicoform, Barcelona</span></li>
+    <li><span class="when">Tools</span><span>Python (NumPy, SciPy, Astropy, JAX), Fortran, CosmoSIS, CLOE, MCMC, HPC</span></li>
+    <li><span class="when">Languages</span><span>Spanish, Catalan (native) · English (fluent)</span></li>
+  </ul></section>
+</main>
+</body>
+</html>
